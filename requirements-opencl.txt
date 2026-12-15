@@ -1,0 +1,3 @@
+# Build dependencies for the optional PyTorch/OpenCL bridge.
+-r requirements-keras.txt
+pybind11==2.13.6

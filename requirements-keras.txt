@@ -1,0 +1,2 @@
+# Exercise 9: use with the existing audio/PyTorch environment.
+keras==3.16.0
